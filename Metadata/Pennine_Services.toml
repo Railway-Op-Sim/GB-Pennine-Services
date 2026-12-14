@@ -1,15 +1,16 @@
 schema_version = "2"
 doc_files = [ "Pennine_service_notes.pdf", "README.md",]
-release_date = "2026-12-14"
+release_date = "2026-11-10"
 country_code = "GB"
 factual = true
-description = ""
+description = "Simulation of the Penines Region around Bradford"
 year = 2026
 display_name = "Pennine Services"
 name = "Pennine Services"
 signal_position = "left"
 author = "AlbertBall"
 contributors = []
+
 [[scenario]]
 rly_file = "North_Pennine_Services.rly"
 name = "North Pennine Services"
