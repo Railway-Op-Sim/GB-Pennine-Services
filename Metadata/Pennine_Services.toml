@@ -1,5 +1,5 @@
 schema_version = "2"
-doc_files = [ "Pennine_service_notes.pdf", "README.md",]
+doc_files = ["Pennine_service_notes.pdf", "README.md"]
 release_date = "2026-11-10"
 country_code = "GB"
 factual = true
@@ -13,19 +13,18 @@ contributors = []
 [[scenario]]
 rly_file = "North_Pennine_Services.rly"
 name = "North Pennine Services"
-ttb_files = [ "North_Pennine_Services.ttb",]
-ssn_files = [ "Starting_session_for_North_Pennine_Services.ssn",]
+ttb_files = ["North_Pennine_Services.ttb"]
+ssn_files = ["Starting_session_for_North_Pennine_Services.ssn"]
 
 [[scenario]]
 rly_file = "South_and_Central_Pennine_Services.rly"
 name = "South and Central Pennine Services"
-ttb_files = [ "South_and_Central_Pennine_Services.ttb",]
-ssn_files = [ "Starting_session_for_South_and_Central_Pennine_Services.ssn",]
+ttb_files = ["South_and_Central_Pennine_Services.ttb"]
+ssn_files = ["Starting_session_for_South_and_Central_Pennine_Services.ssn"]
 
 [[scenario]]
 rly_file = "Combined_Pennine_Services.rly"
 name = "Combined Pennine Services"
-ttb_files = [ "Combined_Pennine_Services.ttb",]
-ssn_files = [ "Starting_session_for_Combined_Pennine_Services.ssn",]
-img_files = [ "Combined_Pennine_Services.bmp", "Combined_Pennine_Services.bmp",]
-
+ttb_files = ["Combined_Pennine_Services.ttb"]
+ssn_files = ["Starting_session_for_Combined_Pennine_Services.ssn"]
+img_files = ["Combined_Pennine_Services.bmp"]
