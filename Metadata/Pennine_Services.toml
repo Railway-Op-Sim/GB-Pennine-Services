@@ -10,7 +10,6 @@ name = "Pennine Services"
 signal_position = "left"
 author = "AlbertBall"
 contributors = []
-
 [[scenario]]
 rly_file = "North_Pennine_Services.rly"
 name = "North Pennine Services"
@@ -28,4 +27,5 @@ rly_file = "Combined_Pennine_Services.rly"
 name = "Combined Pennine Services"
 ttb_files = [ "Combined_Pennine_Services.ttb",]
 ssn_files = [ "Starting_session_for_Combined_Pennine_Services.ssn",]
+img_files = [ "Combined_Pennine_Services.bmp",]
 
