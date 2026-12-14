@@ -4,7 +4,7 @@ This simulation consists of three real railways and timetables with increasing l
 
 Signals should be on the left hand side of the track as is current practice in the UK.
 
-![Track Diagram](Images/RailwayImage%2010-11-2026%2009.19.46%3B%20Combined%20Pennine%20Services.bmp)
+![Track Diagram](Images/Combined_Pennine_Services.bmp)
 
 ## Current Status
 
